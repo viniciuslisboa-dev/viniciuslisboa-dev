@@ -8,8 +8,8 @@ Estou em transição para tecnologia e busco minha primeira vaga **remota** em *
 
 | Projeto | O que é | Tecnologias |
 | --- | --- | --- |
-| [PropostaPro](https://github.com/viniciuslisboadev-ctrl/propostapro) · [ver no ar](https://propostaspro.netlify.app) | SaaS para criar propostas comerciais em PDF, com login, clientes, dashboard e planos via Pix | HTML, Tailwind, JavaScript, Supabase |
-| Calculadora de aposentadoria | Sistema web que estima quando e como uma pessoa pode se aposentar, feito para uma advogada previdenciarista | HTML, CSS, JavaScript |
+| [Prumo](https://github.com/viniciuslisboa-dev/prumo) · [ver no ar](https://prumo-ma.netlify.app) | SaaS que calcula a aposentadoria do servidor estadual do Maranhão regra por regra, com relatório em PDF e a lei de cada valor. Feito para uma advogada previdenciarista | HTML, CSS, JavaScript, Supabase |
+| [PropostaPro](https://github.com/viniciuslisboa-dev/propostapro) · [ver no ar](https://propostaspro.netlify.app) | SaaS para criar propostas comerciais em PDF, com login, clientes, dashboard e planos via Pix | HTML, Tailwind, JavaScript, Supabase |
 
 ## Ferramentas
 
